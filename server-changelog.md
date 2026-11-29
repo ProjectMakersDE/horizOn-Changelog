@@ -9,6 +9,14 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.82.1 (2026-11-29)
+
+
+### Bug Fixes
+
+* **leaderboard:** project-scoped account keys can manage the boards of their own project
+* **validated-actions:** project-scoped account keys can save and reset their own rules
+
 # 1.82.0 (2026-11-24)
 
 
