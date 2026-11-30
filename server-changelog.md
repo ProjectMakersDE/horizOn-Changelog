@@ -9,6 +9,20 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.83.0 (2026-11-30)
+
+
+### Bug Fixes
+
+* **leaderboard:** unit tests for scoring periods and rewards
+* **testimonials:** list only approved testimonials publicly
+
+
+### Features
+
+* **leaderboard:** scoring periods with lazy roll over and claimable rank rewards
+* **testimonials:** optional 1 to 5 star rating per testimonial
+
 ## 1.82.1 (2026-11-29)
 
 
