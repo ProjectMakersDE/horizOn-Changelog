@@ -9,6 +9,22 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.120.0 (2026-12-01)
+
+
+### Bug Fixes
+
+* **branding:** version the favicon and manifest links so browsers load the new icon
+* **home:** REST step names the app API path /api/v1/app/*
+* **leaderboard:** cover the period panel with tests
+* **testimonials:** show switched-off testimonials as inactive in the admin list
+
+
+### Features
+
+* **leaderboard:** scoring periods, rank rewards and previous period view
+* **testimonials:** star ratings on the cards and review markup on the home page
+
 # 1.119.0 (2026-11-24)
 
 
