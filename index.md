@@ -21,7 +21,7 @@ Stay up to date with the latest changes to the horizOn platform.
   <a href="godot-sdk-changelog" class="product-card">
     <h3>Godot SDK</h3>
     <p>Native GDScript plugin for integrating horizOn into Godot Engine projects.</p>
-    <span class="version">v1.14.0</span>
+    <span class="version">v1.15.0</span>
   </a>
   <a href="unity-sdk-changelog" class="product-card">
     <h3>Unity SDK</h3>
@@ -41,7 +41,7 @@ Stay up to date with the latest changes to the horizOn platform.
   <a href="mcp-server-changelog" class="product-card">
     <h3>MCP Server</h3>
     <p>MCP server providing AI coding assistants with horizOn docs, tools, and prompts.</p>
-    <span class="version">v1.14.0</span>
+    <span class="version">v1.15.0</span>
   </a>
 </div>
 

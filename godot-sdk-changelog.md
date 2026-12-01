@@ -9,6 +9,18 @@ All notable changes to the horizOn Godot SDK.
 
 [Back to Overview](.)
 
+# [1.15.0](https://github.com/ProjectMakersDE/horizOn-SDK-Godot/compare/v1.14.0...v1.15.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* **leaderboard:** reward claim succeeds with playerValuesApplied when the local snapshot is stale ([08e6738](https://github.com/ProjectMakersDE/horizOn-SDK-Godot/commit/08e67383104658ef3315828bb9676a2acaa9a834))
+
+
+### Features
+
+* **leaderboard:** scoring periods and rank rewards ([10ba83c](https://github.com/ProjectMakersDE/horizOn-SDK-Godot/commit/10ba83c76f6a606762d8e5f4555847efe95f25e0))
+
 # [1.14.0](https://github.com/ProjectMakersDE/horizOn-SDK-Godot/compare/v1.13.1...v1.14.0) (2026-11-24)
 
 

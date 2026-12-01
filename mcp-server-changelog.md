@@ -9,6 +9,18 @@ All notable changes to the horizOn MCP Server.
 
 [Back to Overview](.)
 
+# [1.15.0](https://github.com/ProjectMakersDE/horizOn-mcp/compare/v1.14.0...v1.15.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* **api-reference:** add leaderboard reward endpoints and scoring periods to the App API snapshot ([e31d126](https://github.com/ProjectMakersDE/horizOn-mcp/commit/e31d12620361999fb79ad363193a1f82baf20f76))
+
+
+### Features
+
+* **leaderboard:** scoring periods and rank rewards ([3213b2f](https://github.com/ProjectMakersDE/horizOn-mcp/commit/3213b2f99227cfc8a855827c85f44a8b5cb94e02))
+
 # [1.14.0](https://github.com/ProjectMakersDE/horizOn-mcp/compare/v1.13.0...v1.14.0) (2026-11-29)
 
 
