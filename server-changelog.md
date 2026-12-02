@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.83.1 (2026-12-02)
+
+
+### Bug Fixes
+
+* **sitemap:** drop the noindex legal pages
+
 # 1.83.0 (2026-11-30)
 
 

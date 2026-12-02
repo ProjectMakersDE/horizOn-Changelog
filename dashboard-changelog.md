@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.120.1 (2026-12-02)
+
+
+### Bug Fixes
+
+* **seo:** noindex the legal pages
+
 # 1.120.0 (2026-12-01)
 
 
