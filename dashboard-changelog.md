@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.120.3 (2026-12-09)
+
+
+### Bug Fixes
+
+* **api-keys:** offer every feature group for account keys
+
 ## 1.120.2 (2026-12-09)
 
 
