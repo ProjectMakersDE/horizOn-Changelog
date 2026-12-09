@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.120.2 (2026-12-09)
+
+
+### Bug Fixes
+
+* **ssr:** stop advertising Express in x-powered-by
+
 ## 1.120.1 (2026-12-02)
 
 
