@@ -9,6 +9,14 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.83.3 (2026-12-09)
+
+
+### Bug Fixes
+
+* **auth:** count only created players against the sign-up limit
+* **security:** project-scoped account keys manage their whole project
+
 ## 1.83.2 (2026-12-09)
 
 
