@@ -9,6 +9,14 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.83.2 (2026-12-09)
+
+
+### Bug Fixes
+
+* **auth:** cover the auth hardening with tests
+* **auth:** harden player auth after the security review of 2026-12-08
+
 ## 1.83.1 (2026-12-02)
 
 
