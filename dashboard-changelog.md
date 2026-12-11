@@ -9,6 +9,27 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.121.0 (2026-12-11)
+
+
+### Bug Fixes
+
+* **account-settings:** confirm address only on button press and keep recipient state in sync
+* **account-settings:** explain the Apple relay login email in the notification settings
+* **account-settings:** map INVALID_TYPE and ADMIN_ONLY of the notification settings
+* **dev-mode:** drop the mock of the retired public ticket lookup
+* **notifications:** decode the unsubscribe token with replaceAll
+* **notifications:** unsubscribe page turns emails off only on a button press
+* **notifications:** unsubscribe spec presses the real ready and retry buttons
+* **tickets:** accept any stored guest address and keep unsent replies
+* **tickets:** guest ticket access with ticket ID and email and reply in the modal
+
+
+### Features
+
+* **account-settings:** email notification settings and unsubscribe page
+* **account-settings:** notification recipient address with double opt-in
+
 ## 1.120.3 (2026-12-09)
 
 
