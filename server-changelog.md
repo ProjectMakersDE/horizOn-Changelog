@@ -9,6 +9,39 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.84.0 (2026-12-11)
+
+
+### Bug Fixes
+
+* **notifications:** exact digest counts and review fixes for account events
+* **notifications:** fluid mail layout, wrapped long words, no settings link for plain addresses
+* **notifications:** keep each plain-text table row apart from user text
+* **notifications:** no default recipient for an Apple private relay login email
+* **notifications:** race-safe recipient limits, resend and mail failure, digests for confirmed addresses
+* **notifications:** record a new account for admins only after the sign-up committed
+* **notifications:** review findings on admin and ticket reply mails
+* **notifications:** second review pass on the account events
+* **notifications:** send every notification mail with a plain-text part
+* **tickets:** guest ticket access and reply with ticket number and email
+* **tickets:** keep the guest email out of ticket creation logs
+* **tickets:** retire the public ticket lookup by number
+
+
+### Features
+
+* **groups:** account group ceiling as percent of the user limit
+* **notifications:** account events and mail contents for the email notifications
+* **notifications:** admin event and ticket reply mails
+* **notifications:** email notification core for dashboard accounts
+* **notifications:** recipient address with double opt-in and guest ticket path
+
+
+### Performance Improvements
+
+* **tickets:** index support tickets in the main database
+* **tickets:** index ticket messages by ticket id
+
 ## 1.83.3 (2026-12-09)
 
 
