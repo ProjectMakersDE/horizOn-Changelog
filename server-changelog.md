@@ -9,6 +9,23 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.84.1 (2026-12-12)
+
+
+### Bug Fixes
+
+* account settings repository test uses one live setting per type
+* carry leaderboard bans to the period that won a roll race
+* check the project scope before the admin entry list reads a board
+* cover the period archive in the leaderboard lease integration test
+* create accounts and account_settings indexes at startup, no ticket collections in account databases
+* **db:** create apple id and created_at account indexes at startup
+* **email:** text/plain part for account mails and no mail to Apple stand-in addresses
+* **leaderboard:** keep a concurrent ban when a score is submitted
+* **realtime:** a key or session change committed before the check no longer ends a socket delivered late
+* recover leaderboard bans of a pod that died during a roll race
+* roll leaderboard periods under the request write lease
+
 # 1.84.0 (2026-12-11)
 
 
