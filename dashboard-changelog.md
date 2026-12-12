@@ -9,6 +9,11 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.121.1 (2026-12-12)
+
+
+Maintenance release without user-facing changes.
+
 # 1.121.0 (2026-12-11)
 
 
