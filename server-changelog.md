@@ -9,6 +9,23 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.85.0 (2026-12-13)
+
+
+### Bug Fixes
+
+* **steam-link:** findings of the external review
+* **steam:** call the Steam feature Steam Integration
+
+
+### Features
+
+* **steam-link:** Steam API name on achievements
+* **steam-link:** Steam friend match
+* **steam-link:** Steam Link pages in the public sitemap
+* **steam-link:** Steam sign-in, sign-up and linking for players
+* **steam-link:** Valve client and encrypted Steam config per API key
+
 ## 1.84.1 (2026-12-12)
 
 
