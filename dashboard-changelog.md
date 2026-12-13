@@ -9,6 +9,29 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.122.0 (2026-12-13)
+
+
+### Bug Fixes
+
+* **modal:** style textboxes and buttons once, keep a muted button muted
+* **steam-link:** SteamLinkManager in the Unity sample and a ticket timeout in the Godot sample
+* **steam:** rename Steam Link to Steam Integration
+
+
+### Features
+
+* **achievements:** optional Steam API name with a Steamworks guide
+* **comparison:** Steam Link in the competitor feature table with sourced values
+* **features:** own SEO title, description and benefits for the Steam Link page
+* **pricing:** Steam Link row in the plan comparison, included in every plan
+* **quickstart:** name Steam among the sign-in and guest link methods
+* **seo:** Steam Link on the roadmap, in llms.txt and in the home featureList
+* **steam-link:** final bento tile and feature page foreground
+* **steam-link:** Quickstart Steam guide, public feature page and bento tile
+* **steam-link:** Steam config modal on the API key and Steam in the player list
+* **steam-link:** Steam data in the dashboard preview and exact action name in the guide
+
 ## 1.121.1 (2026-12-12)
 
 
