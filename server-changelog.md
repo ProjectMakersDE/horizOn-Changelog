@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.85.1 (2026-12-14)
+
+
+### Bug Fixes
+
+* document the Steam friends match response and the Steam API names of achievements in the app OpenAPI
+
 # 1.85.0 (2026-12-13)
 
 
