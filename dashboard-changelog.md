@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.122.1 (2026-12-16)
+
+
+### Bug Fixes
+
+* **quickstart:** guide Steam setup through the first player sign-in
+
 # 1.122.0 (2026-12-13)
 
 
