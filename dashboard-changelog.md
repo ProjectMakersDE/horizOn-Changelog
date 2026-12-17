@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.122.3 (2026-12-17)
+
+
+### Bug Fixes
+
+* **web:** preserve price contrast and preload the active Quickstart locale
+
 ## 1.122.2 (2026-12-17)
 
 
