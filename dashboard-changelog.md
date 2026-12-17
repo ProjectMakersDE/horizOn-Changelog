@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.123.0 (2026-12-17)
+
+
+### Features
+
+* **blog:** insert and play hosted videos inline in localized posts
+
 ## 1.122.3 (2026-12-17)
 
 
