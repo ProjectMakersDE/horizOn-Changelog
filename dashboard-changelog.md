@@ -9,6 +9,14 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.122.2 (2026-12-17)
+
+
+### Bug Fixes
+
+* **seo:** restore localized discovery and keep plan offers accurate
+* **web:** improve checkout contrast and prioritize the mobile hero image
+
 ## 1.122.1 (2026-12-16)
 
 
