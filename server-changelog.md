@@ -9,6 +9,21 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.86.0 (2026-12-19)
+
+
+### Bug Fixes
+
+* **email-sending:** limit each player to one email per 24 hours
+* HTML-escape email template variables in the body
+* isolate cooperative gold deletion cleanup
+* **server:** separate full index manifests from tenant bootstrap
+
+
+### Features
+
+* validate ZomBat cooperative gold settlement
+
 ## 1.85.1 (2026-12-14)
 
 
