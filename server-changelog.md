@@ -9,6 +9,23 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.88.0 (2026-12-21)
+
+
+### Bug Fixes
+
+* **leaderboards:** preserve active slot settings when resolving the score mode
+
+
+### Features
+
+* **leaderboards:** cap continuous validated sums without evicting players
+
+
+### Performance Improvements
+
+* **leaderboards:** skip existing score lookup on board creation
+
 ## 1.87.1 (2026-12-21)
 
 
