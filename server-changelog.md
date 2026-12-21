@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.87.0 (2026-12-21)
+
+
+### Features
+
+* **leaderboards:** settle validated sums and protected object changes with period rewards
+
 # 1.86.0 (2026-12-19)
 
 
