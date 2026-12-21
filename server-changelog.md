@@ -9,6 +9,14 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.87.1 (2026-12-21)
+
+
+### Bug Fixes
+
+* **leaderboards:** bind protected submissions to start rules and close rejected tickets
+* **leaderboards:** retain board bans across concurrent period changes
+
 # 1.87.0 (2026-12-21)
 
 
