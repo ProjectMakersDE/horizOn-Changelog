@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.125.0 (2026-12-21)
+
+
+### Features
+
+* **leaderboards:** configure capped continuous sums for validated boards
+
 # 1.124.0 (2026-12-21)
 
 
