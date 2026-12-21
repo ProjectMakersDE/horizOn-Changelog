@@ -9,6 +9,13 @@ All notable changes to the horizOn Unreal SDK.
 
 [Back to Overview](.)
 
+# [1.17.0](https://github.com/ProjectMakersDE/horizOn-SDK-Unreal/compare/v1.16.0...v1.17.0) (2026-12-21)
+
+
+### Features
+
+* **leaderboards:** expose validated contributions and community rewards ([9766b0f](https://github.com/ProjectMakersDE/horizOn-SDK-Unreal/commit/9766b0f78ef7cf54c00f3333b099b04548393aa3))
+
 # [1.16.0](https://github.com/ProjectMakersDE/horizOn-SDK-Unreal/compare/v1.15.0...v1.16.0) (2026-12-14)
 
 
