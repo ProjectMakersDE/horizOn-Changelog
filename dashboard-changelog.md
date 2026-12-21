@@ -9,6 +9,18 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.124.0 (2026-12-21)
+
+
+### Bug Fixes
+
+* **web:** render multilingual blog posts and trim mobile pricing images
+
+
+### Features
+
+* **leaderboards:** configure validated scoring, shared targets and period results
+
 ## 1.123.1 (2026-12-18)
 
 
