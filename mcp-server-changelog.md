@@ -9,6 +9,13 @@ All notable changes to the horizOn MCP Server.
 
 [Back to Overview](.)
 
+# [1.17.0](https://github.com/ProjectMakersDE/horizOn-mcp/compare/v1.16.1...v1.17.0) (2026-12-21)
+
+
+### Features
+
+* **leaderboards:** configure validated sums and protected fields and claim community rewards ([58237a7](https://github.com/ProjectMakersDE/horizOn-mcp/commit/58237a7cf17d2b6a0721fa648bcb006cc6f29233))
+
 ## [1.16.1](https://github.com/ProjectMakersDE/horizOn-mcp/compare/v1.16.0...v1.16.1) (2026-12-14)
 
 
