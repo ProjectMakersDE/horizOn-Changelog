@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.125.1 (2026-12-21)
+
+
+### Bug Fixes
+
+* **website:** explain validated scores and shared goals in all 15 languages
+
 # 1.125.0 (2026-12-21)
 
 
