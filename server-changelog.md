@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.89.1 (2026-12-22)
+
+
+### Bug Fixes
+
+* **cloud-save:** reserve protected capacity only for approved projects
+
 # 1.89.0 (2026-12-22)
 
 
