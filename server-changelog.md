@@ -9,6 +9,18 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.89.0 (2026-12-22)
+
+
+### Bug Fixes
+
+* **cloud-save:** bind recovery retries to the intended player
+
+
+### Features
+
+* **cloud-save:** coordinate device recovery with versioned writes
+
 # 1.88.0 (2026-12-21)
 
 
