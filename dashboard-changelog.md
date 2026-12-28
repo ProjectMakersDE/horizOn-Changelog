@@ -9,6 +9,15 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.125.2 (2026-12-28)
+
+
+### Bug Fixes
+
+* **blog:** show the launch weekend request estimate inline
+* **pricing:** realign the calculator fallback after deferred content loads
+* **website:** clarify plan prices and gift codes, preload hero art early
+
 ## 1.125.1 (2026-12-21)
 
 
