@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.89.2 (2026-12-29)
+
+
+### Bug Fixes
+
+* **auth:** keep approved BodySeasons mobile sessions revocable across inactivity
+
 ## 1.89.1 (2026-12-22)
 
 
