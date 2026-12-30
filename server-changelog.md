@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.89.4 (2026-12-30)
+
+
+### Bug Fixes
+
+* **cloud-save:** enforce mobile update floors independently of recovery and web
+
 ## 1.89.3 (2026-12-30)
 
 
