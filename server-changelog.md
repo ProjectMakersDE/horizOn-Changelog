@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.89.3 (2026-12-30)
+
+
+### Bug Fixes
+
+* **achievements:** retain Steam API names in compact project catalogs
+
 ## 1.89.2 (2026-12-29)
 
 
