@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.127.2 (2027-01-01)
+
+
+### Bug Fixes
+
+* **ui:** keep player emails in their column, free the AI form help texts and correct wording
+
 ## 1.127.1 (2027-01-01)
 
 
