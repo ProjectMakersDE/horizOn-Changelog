@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.126.0 (2027-01-01)
+
+
+### Features
+
+* **smtp:** choose a mail server per project
+
 ## 1.125.2 (2026-12-28)
 
 
