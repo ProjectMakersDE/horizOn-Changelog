@@ -9,6 +9,18 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.91.0 (2027-01-01)
+
+
+### Bug Fixes
+
+* **mail:** close the gaps an independent review found in the player mail limits
+
+
+### Features
+
+* **mail:** limit player mails through horizon.pm and close the ways to misuse them
+
 # 1.90.0 (2027-01-01)
 
 
