@@ -9,6 +9,13 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.91.2 (2027-01-01)
+
+
+### Bug Fixes
+
+* **users:** name the real 30 character limit when a username is too long
+
 ## 1.91.1 (2027-01-01)
 
 
