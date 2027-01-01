@@ -9,6 +9,19 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+# 1.90.0 (2027-01-01)
+
+
+### Bug Fixes
+
+* **email:** cover the mail server endpoints and limits with tests
+* **email:** send account mails from noreply@horizon.pm
+
+
+### Features
+
+* **smtp:** choose a mail server per project
+
 ## 1.89.4 (2026-12-30)
 
 
