@@ -9,6 +9,15 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.127.1 (2027-01-01)
+
+
+### Bug Fixes
+
+* **mail:** ask for the SMTP password again when host or username changed
+* **news:** ask for the AI key again when the base URL changed
+* **news:** keep the hint for the AI key clear of the character counter
+
 # 1.127.0 (2027-01-01)
 
 
