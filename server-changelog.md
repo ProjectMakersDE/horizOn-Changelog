@@ -9,6 +9,15 @@ All notable changes to the horizOn Server (Backend API).
 
 [Back to Overview](.)
 
+## 1.91.1 (2027-01-01)
+
+
+### Bug Fixes
+
+* **auth:** accept player emails with up to 254 characters
+* **mail:** ask for the SMTP password again when host or username changed
+* **news:** ask for the AI key again when the base URL changed
+
 # 1.91.0 (2027-01-01)
 
 
