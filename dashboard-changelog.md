@@ -9,6 +9,18 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+# 1.127.0 (2027-01-01)
+
+
+### Bug Fixes
+
+* **players:** no empty gap above the player list and no broken badge on phones
+
+
+### Features
+
+* **smtp:** show today's player mails and a notice when a limit was reached
+
 # 1.126.0 (2027-01-01)
 
 
