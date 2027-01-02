@@ -9,6 +9,13 @@ All notable changes to the horizOn Dashboard (Frontend).
 
 [Back to Overview](.)
 
+## 1.127.3 (2027-01-02)
+
+
+### Bug Fixes
+
+* **i18n:** address readers with ihr in the remaining German texts
+
 ## 1.127.2 (2027-01-01)
 
 
